@@ -1,0 +1,14 @@
+# Keep raw exports and local analysis private.
+private/*
+!private/.gitkeep
+
+*.zip
+*.json
+*.csv
+*.html
+
+# Local scratch files
+.DS_Store
+Thumbs.db
+__pycache__/
+
